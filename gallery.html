@@ -1,0 +1,338 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | LA Factory Barber and Beauty — Los Angeles, CA</title>
+  <meta name="description" content="Explore fresh fades, clean lineups, men&#39;s and women&#39;s hairstyles, hair transformations, and the studio interior at LA Factory Barber and Beauty in Los Angeles, CA.">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Jost:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-metallic-gold selection:text-matte-black">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Sticky Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-matte-black text-warm-off-white border-b border-charcoal-gray">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl h-20 flex items-center justify-between gap-gutter-md">
+        <!-- Brand Name -->
+        <a href="index.html" class="flex flex-col leading-none group focus-visible:outline focus-visible:outline-2 focus-visible:outline-metallic-gold rounded-sm">
+          <span class="font-display text-title-lg uppercase tracking-widest text-warm-off-white group-hover:text-metallic-gold transition-colors duration-state-change" data-design-text-token="title-lg">LA Factory</span>
+          <span class="font-label text-label-md uppercase text-metallic-gold" data-design-text-token="label-md">Barber &amp; Beauty</span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="index.html" class="font-label text-label-lg uppercase text-warm-off-white hover:text-metallic-gold transition-colors duration-state-change" data-design-text-token="label-lg">Home</a>
+          <a href="about.html" class="font-label text-label-lg uppercase text-warm-off-white hover:text-metallic-gold transition-colors duration-state-change" data-design-text-token="label-lg">About Us</a>
+          <a href="services.html" class="font-label text-label-lg uppercase text-warm-off-white hover:text-metallic-gold transition-colors duration-state-change" data-design-text-token="label-lg">Services</a>
+          <a href="#gallery-hero" aria-current="page" class="font-label text-label-lg uppercase text-metallic-gold transition-colors duration-state-change" data-design-text-token="label-lg">Gallery</a>
+          <a href="contact.html" class="font-label text-label-lg uppercase text-warm-off-white hover:text-metallic-gold transition-colors duration-state-change" data-design-text-token="label-lg">Contact</a>
+        </nav>
+
+        <!-- Desktop Book Now CTA + Mobile Hamburger -->
+        <div class="flex items-center gap-gutter-md">
+          <!-- COMPONENT: button-primary-gold -->
+          <a href="contact.html" data-component-id="button-primary-gold" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded-sm bg-metallic-gold text-matte-black font-label text-label-lg uppercase tracking-widest transition-colors duration-state-change ease-state-change hover:bg-champagne-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-metallic-gold">
+            <span data-design-text-token="label-lg">Book Now</span>
+          </a>
+
+          <!-- COMPONENT: button-icon (Mobile Menu Toggle) -->
+          <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav-drawer" data-action="toggle-mobile-menu" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-sm border border-charcoal-gray text-warm-off-white transition-colors duration-state-change ease-state-change hover:border-metallic-gold hover:text-metallic-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-metallic-gold">
+            <span id="mobile-menu-icon" class="material-symbols-outlined">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-nav-drawer" hidden class="lg:hidden bg-matte-black border-t border-charcoal-gray px-gutter-lg py-gutter-lg">
+        <nav aria-label="Mobile Navigation" class="flex flex-col gap-gutter-md">
+          <a href="index.html" class="font-label text-label-lg uppercase text-warm-off-white hover:text-metallic-gold py-gutter-xs" data-design-text-token="label-lg">Home</a>
+          <a href="about.html" class="font-label text-label-lg uppercase text-warm-off-white hover:text-metallic-gold py-gutter-xs" data-design-text-token="label-lg">About Us</a>
+          <a href="services.html" class="font-label text-label-lg uppercase text-warm-off-white hover:text-metallic-gold py-gutter-xs" data-design-text-token="label-lg">Services</a>
+          <a href="#gallery-hero" aria-current="page" class="font-label text-label-lg uppercase text-metallic-gold py-gutter-xs" data-design-text-token="label-lg">Gallery</a>
+          <a href="contact.html" class="font-label text-label-lg uppercase text-warm-off-white hover:text-metallic-gold py-gutter-xs" data-design-text-token="label-lg">Contact</a>
+          <div class="pt-gutter-sm border-t border-charcoal-gray">
+            <a href="contact.html" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-sm bg-metallic-gold text-matte-black font-label text-label-lg uppercase tracking-widest transition-colors duration-state-change hover:bg-champagne-gold">
+              <span data-design-text-token="label-lg">Book Now</span>
+            </a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Editorial Page Header -->
+      <section id="gallery-hero" class="bg-matte-black text-warm-off-white py-section-sm md:py-section-lg border-b border-charcoal-gray">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-md max-w-3xl">
+            <span class="font-label text-label-md uppercase text-metallic-gold tracking-widest" data-design-text-token="label-md">
+              Studio Portfolio
+            </span>
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md uppercase text-warm-off-white text-balance">
+              RECENT WORK &amp; ATMOSPHERE.
+            </h1>
+            <p class="font-body text-body-lg text-light-surface-container max-w-prose text-pretty" data-design-text-token="body-lg">
+              Fresh fades, clean lineups, men&#39;s and women&#39;s hairstyles, transformations, and a look inside our Culver Boulevard studio.
+            </p>
+          </div>
+
+          <!-- Category Filter Tabs -->
+          <div class="flex flex-wrap items-center gap-gutter-sm pt-gutter-sm" role="tablist" aria-label="Filter gallery items">
+            <button type="button" role="tab" aria-selected="true" data-action="filter-gallery" data-filter="all" class="gallery-tab px-gutter-lg py-gutter-sm rounded-sm bg-metallic-gold text-matte-black font-label text-label-lg uppercase tracking-widest transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">All Work</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-action="filter-gallery" data-filter="barbering" class="gallery-tab px-gutter-lg py-gutter-sm rounded-sm border border-charcoal-gray bg-charcoal-gray text-warm-off-white font-label text-label-lg uppercase tracking-widest transition-colors duration-state-change hover:border-metallic-gold">
+              <span data-design-text-token="label-lg">Barbering</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-action="filter-gallery" data-filter="beauty" class="gallery-tab px-gutter-lg py-gutter-sm rounded-sm border border-charcoal-gray bg-charcoal-gray text-warm-off-white font-label text-label-lg uppercase tracking-widest transition-colors duration-state-change hover:border-metallic-gold">
+              <span data-design-text-token="label-lg">Beauty</span>
+            </button>
+            <button type="button" role="tab" aria-selected="false" data-action="filter-gallery" data-filter="studio" class="gallery-tab px-gutter-lg py-gutter-sm rounded-sm border border-charcoal-gray bg-charcoal-gray text-warm-off-white font-label text-label-lg uppercase tracking-widest transition-colors duration-state-change hover:border-metallic-gold">
+              <span data-design-text-token="label-lg">The Studio</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Instagram-Inspired Gallery Grid -->
+      <section class="bg-light-surface text-light-on-surface py-section-sm md:py-section-lg border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-gutter-xl">
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-lg" id="gallery-grid">
+
+            <!-- Item 1: Fresh Fades -->
+            <button type="button" data-gallery-category="barbering" data-action="open-lightbox" data-lightbox-src="../../images/gallery_fade.jpg" data-lightbox-title="Fresh Fades" data-lightbox-caption="Barbering — Crisp skin fade and sharp hairline finish." class="gallery-item group text-left flex flex-col gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm">
+              <div class="relative w-full overflow-hidden rounded-sm border border-light-outline-variant bg-light-surface-container aspect-square">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAmxWzoye1in_1X9m-JqXIsy_mjUX9mgSQuOyIjMTzknZJRrrWZ-nBHhHmJcLoUf4Vv99BC8_KwH47VEEHvkfmWa2n6zIGr8T8ZmQtQKYL1Grr7_4F3Dhu90CzvkqHVtqlfrczrWiewKudoILY32zK7-BU_-chkzWrRYHvIlcIWwYAG__BtZaElwcaNm-GRt5sEVsRccWjlurQaDFrdwb3rYRddjkx9TxOBks4aHvt72QbnUnLv" alt="Fresh skin fade haircut at LA Factory Barber and Beauty" class="w-full h-full object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-105">
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Fresh Fades</span>
+                <span class="font-label text-label-md uppercase text-light-tertiary" data-design-text-token="label-md">Barbering</span>
+              </div>
+            </button>
+
+            <!-- Item 2: Clean Lineups -->
+            <button type="button" data-gallery-category="barbering" data-action="open-lightbox" data-lightbox-src="../../images/gallery_lineup.jpg" data-lightbox-title="Clean Lineups" data-lightbox-caption="Barbering — Razor-sharp beard trim and perimeter edge-up." class="gallery-item group text-left flex flex-col gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm">
+              <div class="relative w-full overflow-hidden rounded-sm border border-light-outline-variant bg-light-surface-container aspect-square">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDTpwSdq9LKdbJF0xR-CV9qPyPe0-1EserkvMVCOT8_Fxjw1I1lWns8toUq7YhZwpILOZj3gQ5-CqQiApiy97sY6Y1ZSPoXw06FgWP9qfIF5Zd0R7PYsK_Rc-7FLqs6dJlFRrBsdr0qNkFd-_KBrnTT9BvUrR2rgXTe2PzIFpE8OZiR_ZXoeCBPTjiWAYTRtmE-7-LZWxNeY6rCKbyDNnLAaIlD8XqDVEB64-T5RaB902_0RPClnV3X" alt="Clean hairline and beard trim lineup" class="w-full h-full object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-105">
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Clean Lineups</span>
+                <span class="font-label text-label-md uppercase text-light-tertiary" data-design-text-token="label-md">Barbering</span>
+              </div>
+            </button>
+
+            <!-- Item 3: Women's Blowouts -->
+            <button type="button" data-gallery-category="beauty" data-action="open-lightbox" data-lightbox-src="../../images/gallery_womens_blowout.jpg" data-lightbox-title="Blowouts &amp; Styling" data-lightbox-caption="Beauty — Smooth, voluminous blowout tailored for lasting movement." class="gallery-item group text-left flex flex-col gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm">
+              <div class="relative w-full overflow-hidden rounded-sm border border-light-outline-variant bg-light-surface-container aspect-square">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD5z25D2qRU0kyf000B6CpzZ8_pUepdy4lDonZbyMclKsmvq1UhikePx2H53K1qsyEXOvKkNAfyzM4j7cL70TRZgSWqVQA07QaBE_SIQIQledWGY-VkoIii3SVEHWhgi_JBWwCFQN5OtyPSQLuPBgKc-YEDDNBTA6VH7VW15Bga7Kw4boSjroP4DngkEdAmxub7Sp2Q66BDLN6DDuJ_KxXxyI-Va9VmEJtZnKjIQ5uAMjMTW7IHwhtiPS1XlnLWxQ8" alt="Women&#39;s glossy blowout styling" class="w-full h-full object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-105">
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Blowouts &amp; Styling</span>
+                <span class="font-label text-label-md uppercase text-light-tertiary" data-design-text-token="label-md">Beauty</span>
+              </div>
+            </button>
+
+            <!-- Item 4: Men's Hairstyles -->
+            <button type="button" data-gallery-category="barbering" data-action="open-lightbox" data-lightbox-src="../../images/gallery_mens_style.jpg" data-lightbox-title="Men&#39;s Hairstyles" data-lightbox-caption="Barbering — Modern textured crop with natural taper." class="gallery-item group text-left flex flex-col gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm">
+              <div class="relative w-full overflow-hidden rounded-sm border border-light-outline-variant bg-light-surface-container aspect-square">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA0iS4VLrDKgb_xCI48ToG89k3NnwDMp_n_XIjjfDhtud3hPmsi2tK0_JaUrnjxbMySgxq0p4oFKqfr-S6wBPDLWvom9LDaEF_9RZNQML8jHHX-wAVu5ppLXV3IlosXBaKsWOV7j513HCx1CrzDZCsQKiHjK8ndBx3un9oslcrca6PqliqJyba-xkXPQ2xmrjis9PhTM287YRxD87NIaj2cbXUxtgrUmuFSRnD5fJ32mOEvVwC6JXSRMqNTEio" alt="Modern men&#39;s textured crop hairstyle" class="w-full h-full object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-105">
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Men&#39;s Hairstyles</span>
+                <span class="font-label text-label-md uppercase text-light-tertiary" data-design-text-token="label-md">Barbering</span>
+              </div>
+            </button>
+
+            <!-- Item 5: Hair Transformations -->
+            <button type="button" data-gallery-category="beauty" data-action="open-lightbox" data-lightbox-src="../../images/gallery_hair_transformation.jpg" data-lightbox-title="Hair Transformations" data-lightbox-caption="Beauty — Contemporary layered cut and sleek studio finish." class="gallery-item group text-left flex flex-col gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm">
+              <div class="relative w-full overflow-hidden rounded-sm border border-light-outline-variant bg-light-surface-container aspect-square">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCMb4tO9L0oRZQxedE2EKv8-lX5tARQ2q68OKolsV5myALcRljwWKiAhwWRj5DxoLLNlsw4G7ohU37a-Yn63zIqeK-lK7Bga3yvhEBlMKk5fyY4Jo40PfjHk2ZDKxyVZIwkRd4_0CfNkJB6sjM-odNHsLTIHu0bO9WJrSssXziATsJDmfyMHFqyzigxvL3hT-JVDNCfYKEICd2QugmZrrTTYQnrWg6yi9ib02-Oi_o_tBBBkKkfPqIRKqq9gOXskQGwe9AaCgM" alt="Contemporary hair transformation and layered cut" class="w-full h-full object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-105">
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Hair Transformations</span>
+                <span class="font-label text-label-md uppercase text-light-tertiary" data-design-text-token="label-md">Beauty</span>
+              </div>
+            </button>
+
+            <!-- Item 6: Barbers at Work -->
+            <button type="button" data-gallery-category="barbering" data-action="open-lightbox" data-lightbox-src="../../images/about_craft.jpg" data-lightbox-title="Barbers at Work" data-lightbox-caption="Barbering — Precision scissor work and unhurried attention to detail." class="gallery-item group text-left flex flex-col gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm">
+              <div class="relative w-full overflow-hidden rounded-sm border border-light-outline-variant bg-light-surface-container aspect-square">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBdZ8-BdtJ4lMUOGrZyw7mBvqQIouRZddjYwBrt7pgwwu137IJ7ZKvCCVtO8xlzTTkoWLQVZxfIKMYTi4zSQNYtvReSIEbU2VHWwTRZwdDEOOw3hE4EsaZ_vjzhzBOBdVSWP0m3KDVNHUEHIQIZ8yOpVCIiSJ9oxmT3PBVfrZxTkbE_8Oyl3Srp0-DKaUEVR3HAVEdJRcu7GEwQu_50uYF3_XdOxrMf4Ks0J5fzOYCEflJWmp-J" alt="Barber working with precision shears on a client" class="w-full h-full object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-105">
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Barbers at Work</span>
+                <span class="font-label text-label-md uppercase text-light-tertiary" data-design-text-token="label-md">Barbering</span>
+              </div>
+            </button>
+
+            <!-- Item 7: Shop Interior -->
+            <button type="button" data-gallery-category="studio" data-action="open-lightbox" data-lightbox-src="../../images/gallery_shop_interior.jpg" data-lightbox-title="Shop Interior" data-lightbox-caption="The Studio — Matte black stations, warm off-white walls, and natural California light." class="gallery-item group text-left flex flex-col gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm">
+              <div class="relative w-full overflow-hidden rounded-sm border border-light-outline-variant bg-light-surface-container aspect-square">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCf1JWTDpAWzDMKbOSXK21eSQRPJOpw8h2FqP81mEsBhK57O2-baV9Gb7TzuFznAmeeC8O5UFbtyQRE-EFjCJ7F0nIu6yaYCmfunNtsxGJe8nHD3VAhphIfBuPEWoxyUS2MzYsuZ8z-bP32C-Ex9ckoZyDC2tZwAn7LH_xztHLryW1SKH6tN-M0ikl1WfOTJWS-xff6_YlGOcnj9SUlIMjwER2Z3HCA8JjpzZKoB4SLSDkpzGHdBz4F-BqziaJRfmE" alt="Minimalist matte black and warm off-white studio interior" class="w-full h-full object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-105">
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Shop Interior</span>
+                <span class="font-label text-label-md uppercase text-light-tertiary" data-design-text-token="label-md">The Studio</span>
+              </div>
+            </button>
+
+            <!-- Item 8: Culver Blvd Atmosphere -->
+            <button type="button" data-gallery-category="studio" data-action="open-lightbox" data-lightbox-src="../../images/hero_barbershop.jpg" data-lightbox-title="Culver Blvd Studio" data-lightbox-caption="The Studio — Our Los Angeles grooming and beauty destination at 11616 Culver Blvd." class="gallery-item group text-left flex flex-col gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded-sm">
+              <div class="relative w-full overflow-hidden rounded-sm border border-light-outline-variant bg-light-surface-container aspect-square">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCKksFeX1iBzhKVIbiex4dVtzqSLF1uaY5LXiica51A-SQ_aXr-PmoXcMxs5KF8Cx8Z7vhaC2XTPUye14NzuKZLgkB0Vf9GdVIOoDKyoyndbNlF3CVGWt65Ni5z8pu3bDrUQiVXBCK7botFNJ0zRRsx0XRatrs0ZsKHd-bz5T4MZIlaFRS6gzwp1BvjKVHIoceEeEgJw9PC7jnT6FKoX9HgrjJryrsVf58uo92r0nqzdtGjj7bZdW57fug" alt="LA Factory Barber and Beauty studio atmosphere" class="w-full h-full object-cover transition-transform duration-image-hover ease-image-hover group-hover:scale-105">
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Culver Blvd Studio</span>
+                <span class="font-label text-label-md uppercase text-light-tertiary" data-design-text-token="label-md">The Studio</span>
+              </div>
+            </button>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Social & Booking Callout -->
+      <section class="bg-matte-black text-warm-off-white py-section-sm md:py-section-lg">
+        <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col md:flex-row md:items-center justify-between gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm max-w-2xl">
+            <span class="font-label text-label-md uppercase text-metallic-gold" data-design-text-token="label-md">Stay Connected</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg uppercase text-warm-off-white text-balance" data-design-text-token="headline-lg">
+              FOLLOW OUR LATEST WORK.
+            </h2>
+            <p class="font-body text-body-md text-light-surface-container text-pretty" data-design-text-token="body-md">
+              Placeholder gallery photography shown until studio photos are uploaded. Connect your Instagram profile or book your next visit at 11616 Culver Blvd.
+            </p>
+          </div>
+          <div class="flex flex-wrap items-center gap-gutter-md">
+            <!-- COMPONENT: button-primary-gold -->
+            <a href="contact.html" data-component-id="button-primary-gold" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-sm bg-metallic-gold text-matte-black font-label text-label-lg uppercase tracking-widest transition-colors duration-state-change ease-state-change hover:bg-champagne-gold">
+              <span data-design-text-token="label-lg">Book an Appointment</span>
+            </a>
+            <a href="contact.html" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-sm border border-warm-off-white text-warm-off-white font-label text-label-lg uppercase tracking-widest transition-colors duration-state-change hover:bg-warm-off-white hover:text-matte-black">
+              <span data-design-text-token="label-lg">[Instagram Link]</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-matte-black text-warm-off-white border-t border-charcoal-gray py-section-sm">
+      <div class="max-w-7xl mx-auto px-gutter-lg md:px-gutter-xl flex flex-col gap-gutter-xl">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+          <!-- Brand Column -->
+          <div class="md:col-span-5 flex flex-col gap-gutter-md">
+            <div class="flex flex-col leading-none">
+              <span class="font-display text-headline-sm uppercase tracking-widest text-warm-off-white" data-design-text-token="headline-sm">LA Factory</span>
+              <span class="font-label text-label-md uppercase text-metallic-gold" data-design-text-token="label-md">Barber and Beauty</span>
+            </div>
+            <p class="font-body text-body-sm text-light-surface-container max-w-sm text-pretty" data-design-text-token="body-sm">
+              Barbershop and Beauty Salon in Los Angeles, CA. Precision grooming, fades, haircuts, and contemporary beauty services.
+            </p>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-md uppercase text-metallic-gold mb-gutter-xs" data-design-text-token="label-md">Navigation</span>
+            <a href="index.html" class="font-body text-body-sm text-light-surface-container hover:text-metallic-gold transition-colors duration-state-change" data-design-text-token="body-sm">Home</a>
+            <a href="about.html" class="font-body text-body-sm text-light-surface-container hover:text-metallic-gold transition-colors duration-state-change" data-design-text-token="body-sm">About Us</a>
+            <a href="services.html" class="font-body text-body-sm text-light-surface-container hover:text-metallic-gold transition-colors duration-state-change" data-design-text-token="body-sm">Services</a>
+            <a href="#gallery-hero" class="font-body text-body-sm text-metallic-gold transition-colors duration-state-change" data-design-text-token="body-sm">Gallery</a>
+            <a href="contact.html" class="font-body text-body-sm text-light-surface-container hover:text-metallic-gold transition-colors duration-state-change" data-design-text-token="body-sm">Contact</a>
+          </div>
+
+          <!-- Address & Contact Placeholders -->
+          <div class="md:col-span-4 flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-md uppercase text-metallic-gold mb-gutter-xs" data-design-text-token="label-md">Studio Info</span>
+            <p class="font-body text-body-sm text-light-surface-container" data-design-text-token="body-sm">
+              11616 Culver Blvd, Los Angeles, CA 90066
+            </p>
+            <p class="font-body text-body-sm text-light-surface-container" data-design-text-token="body-sm">
+              Phone: 310-722-5287
+            </p>
+            <p class="font-body text-body-sm text-light-surface-container" data-design-text-token="body-sm">
+              Hours: Mon - Fri 10am - 7pm<br>Sat 10am - 6pm<br>Sun Closed
+            </p>
+            <div class="flex items-center gap-gutter-md pt-gutter-sm">
+              <a href="contact.html" aria-label="Instagram placeholder" class="inline-flex items-center justify-center w-9 h-9 rounded-sm border border-charcoal-gray text-warm-off-white hover:border-metallic-gold hover:text-metallic-gold transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">photo_camera</span>
+              </a>
+              <a href="contact.html" aria-label="Website share placeholder" class="inline-flex items-center justify-center w-9 h-9 rounded-sm border border-charcoal-gray text-warm-off-white hover:border-metallic-gold hover:text-metallic-gold transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-title-lg" aria-hidden="true">public</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="border-t border-charcoal-gray pt-gutter-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-sm">
+          <p class="font-label text-label-sm text-light-surface-container" data-design-text-token="label-sm">
+            © 2026 LA Factory Barber and Beauty. All rights reserved.
+          </p>
+          <p class="font-label text-label-sm text-metallic-gold" data-design-text-token="label-sm">
+            11616 Culver Blvd · Los Angeles, CA
+          </p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox-modal" hidden class="fixed inset-0 z-50 bg-matte-black/90 flex items-center justify-center p-gutter-lg" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="bg-light-surface text-light-on-surface border border-light-outline-variant rounded-sm max-w-2xl w-full overflow-hidden flex flex-col">
+      <div class="flex items-center justify-between gap-gutter-md px-gutter-lg py-gutter-md border-b border-light-outline-variant">
+        <div>
+          <h3 id="lightbox-title" class="font-headline text-title-lg uppercase text-light-on-surface" data-design-text-token="title-lg">Photo</h3>
+          <p id="lightbox-caption" class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm"></p>
+        </div>
+        <button type="button" data-action="close-lightbox" aria-label="Close photo preview" class="inline-flex items-center justify-center w-9 h-9 rounded-sm border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+          <span class="material-symbols-outlined" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="bg-matte-black flex items-center justify-center">
+        <img id="lightbox-img" src alt class="w-full max-h-[716px] object-contain" data-stitch-vh="max-h-[716px]===max-h-[70vh]">
+      </div>
+    </div>
+  </div>
+
+  <!-- Configurable Booking Modal -->
+  <div id="booking-modal" hidden class="fixed inset-0 z-50 bg-matte-black/80 flex items-center justify-center p-gutter-lg" role="dialog" aria-modal="true" aria-labelledby="booking-modal-title">
+    <div class="bg-light-surface text-light-on-surface border border-light-outline-variant rounded-sm max-w-lg w-full p-gutter-xl flex flex-col gap-gutter-lg">
+      <div class="flex items-start justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-md">
+        <div>
+          <span class="font-label text-label-md uppercase text-light-tertiary block mb-gutter-xs" data-design-text-token="label-md">Appointments</span>
+          <h3 id="booking-modal-title" class="font-headline text-headline-sm uppercase text-light-on-surface" data-design-text-token="headline-sm">Book at LA Factory</h3>
+        </div>
+        <button type="button" data-action="close-booking-modal" aria-label="Close booking dialog" class="inline-flex items-center justify-center w-9 h-9 rounded-sm border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+          <span class="material-symbols-outlined" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+        Connect this button to your preferred booking platform (such as Square, Booksy, or Vagaro) or reach out directly to schedule your visit at 11616 Culver Blvd, Los Angeles, CA 90066.
+      </p>
+
+      <div class="bg-light-surface-container p-gutter-md rounded-sm border border-light-outline-variant flex flex-col gap-gutter-xs">
+        <span class="font-label text-label-md uppercase text-light-tertiary" data-design-text-token="label-md">Configurable Booking Link</span>
+        <span class="font-body text-body-sm text-light-on-surface" data-design-text-token="body-sm">[Booking URL Placeholder — Connect Scheduler]</span>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-end gap-gutter-md pt-gutter-sm">
+        <button type="button" data-action="close-booking-modal" class="px-gutter-lg py-gutter-sm rounded-sm border border-light-outline-variant text-light-on-surface font-label text-label-lg uppercase tracking-widest hover:bg-light-surface-container transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Close</span>
+        </button>
+        <a href="contact.html" data-action="close-booking-modal" class="px-gutter-lg py-gutter-sm rounded-sm bg-light-primary text-light-on-primary font-label text-label-lg uppercase tracking-widest hover:bg-light-secondary transition-colors duration-state-change">
+          <span data-design-text-token="label-lg">Contact Studio</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  
+
+
+<script src="assets/js/site.js" defer></script>
+</body></html>
